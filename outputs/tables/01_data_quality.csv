@@ -1,0 +1,33 @@
+column,dtype,missing_n,missing_pct,n_unique,example
+timestamp,object,0,0.0,1200,9/20/2026 20:06:52
+education_level,object,0,0.0,17,Pre school
+platform_usage_duration,object,0,0.0,5,Less than three months
+age,object,0,0.0,60,16
+father_profession,object,0,0.0,52,Business
+father_education,float64,1200,100.0,0,
+mother_profession,object,0,0.0,28,Service (Govt./Private)
+regular_login,int64,0,0.0,5,3
+watch_full_lectures,int64,0,0.0,5,3
+complete_quizzes,int64,0,0.0,5,3
+active_participation_live,int64,0,0.0,5,3
+routine_consistency_support,int64,0,0.0,5,3
+teaching_method_clarity,int64,0,0.0,5,3
+materials_helpfulness,int64,0,0.0,5,3
+motivation_to_continue,int64,0,0.0,5,3
+teacher_connection,int64,0,0.0,5,3
+meets_expectations,int64,0,0.0,5,3
+technical_problems,int64,0,0.0,5,4
+internet_connectivity_issue,int64,0,0.0,5,4
+issue_type,object,1,0.08,53,"Internet Issue, App issue, Zoom issue, W"
+ever_dropped_out,object,0,0.0,2,Yes
+dropout_reason,object,12,1.0,69,Technical problems
+like_most_text,object,31,2.58,227,Basic features only
+problems_faced_text,object,264,22.0,5,Difficult to stay focused during class
+improvements_suggested_text,object,59,4.92,194,Improve internet stability and app speed
+overall_feeling_text,object,0,0.0,215,Not very satisfied
+dislike_most_text,object,42,3.5,194,Difficult to focus and engage
+hours_per_week,object,0,0.0,4,Less than 2 hours
+academic_performance_change,object,0,0.0,9,Improved slightly(সামান্য উন্নতি হয়েছে)
+extra_col_29,float64,1200,100.0,0,
+extra_col_30,float64,1200,100.0,0,
+target,int64,0,0.0,2,1

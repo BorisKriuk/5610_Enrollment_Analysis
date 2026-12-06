@@ -1,0 +1,7 @@
+model,params
+Baseline (prior),{}
+Logistic (L2),{'clf__C': np.float64(0.02310129700083159)}
+Elastic-net logit,"{'clf__l1_ratio': 0.15, 'clf__C': np.float64(0.01)}"
+Random forest,"{'clf__min_samples_leaf': 1, 'clf__max_features': 'sqrt', 'clf__max_depth': 8}"
+Gradient boosting,"{'clf__min_samples_leaf': 20, 'clf__max_leaf_nodes': 15, 'clf__max_iter': 300, 'clf__max_depth': 3, 'clf__learning_rate': 0.03, 'clf__l2_regularization': 2.0}"
+SVM (RBF),"{'clf__gamma': 0.1, 'clf__C': np.float64(0.31622776601683794)}"

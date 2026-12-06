@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# macOS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets
+.env
